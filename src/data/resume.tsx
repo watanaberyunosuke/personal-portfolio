@@ -199,8 +199,8 @@ export const DATA = {
       location: "",
       title: "Portfolio and Investment Advisor, Commercial Banking Division & Global Banking and Markets Division",
       logoUrl: "/hsbc.png",
-      start: "Nov 2019",
-      end: "Jan 2020",
+      start: "",
+      end: "",
       description:
         "Managed clients' project financing needs and advised on their finance structure and on primary and secondary market operations across international finance markets. Clients including CK Hutchison Holdings, Swire Group, Dairy Farm International Holdings and China Resources Holdings Company Limited. Led due diligence on existing and onboarding clients to assess risk, and produced industry analysis, valuation and review of global and local financial instruments to inform recommendations.",
     },
@@ -211,8 +211,8 @@ export const DATA = {
       location: "",
       title: "Staff Accountant",
       logoUrl: "/ey.png",
-      start: "Nov 2018",
-      end: "Feb 2019",
+      start: "",
+      end: "",
       description:
         "Performed internal audit and financial report audit services for clients in the Financial Services industry. Provided internal governance and compliance advisory services, with in-depth knowledge of risk assessment at both segment and organisational level. Received 4.6 out of 5 for appraisal.",
     },
@@ -223,8 +223,8 @@ export const DATA = {
       location: "",
       title: "Account Assistant",
       logoUrl: "/smbc.jpg",
-      start: "Dec 2017",
-      end: "Feb 2018",
+      start: "",
+      end: "",
       description:
         "Managed client accounts and assisted clients with international transaction settlement and remittance. Supported clients in meeting Anti-Money Laundering reporting obligations required by government regulation, bridging between clients and government agencies as well as trade counterparties.",
     },
