@@ -11,7 +11,7 @@ export const DATA = {
     "Data Engineer and Software Engineer. Improving human society through technology and digital health.",
   summary:
     "I am a data engineer and software engineer focused on improving human society through technology and digital health. My work spans data engineering, software development, and DevOps, with an emphasis on building maintainable systems, reliable platforms, and practical products that connect data to real-world outcomes. I enjoy working across the stack, from modern frontend frameworks to cloud infrastructure and large-scale data tooling.",
-  avatarUrl: "",
+  avatarUrl: "/avatar.png",
   techStack: [
     {
       title: "Data Engineering",
@@ -191,6 +191,42 @@ export const DATA = {
       end: "Jan 2024",
       description:
         "Utilised Azure Databricks to process and transform large datasets for analytics. Implemented ETL pipelines using Azure Data Factory and designed PowerBI dashboards for department stakeholders. Decoded legacy SSRS code to extract critical business logic.",
+    },
+    {
+      company: "HSBC",
+      href: "https://www.hsbc.com",
+      badges: [],
+      location: "",
+      title: "Portfolio and Investment Advisor, Commercial Banking Division & Global Banking and Markets Division",
+      logoUrl: "/hsbc.png",
+      start: "Nov 2019",
+      end: "Jan 2020",
+      description:
+        "Managed clients' project financing needs and advised on their finance structure and on primary and secondary market operations across international finance markets. Clients including CK Hutchison Holdings, Swire Group, Dairy Farm International Holdings and China Resources Holdings Company Limited. Led due diligence on existing and onboarding clients to assess risk, and produced industry analysis, valuation and review of global and local financial instruments to inform recommendations.",
+    },
+    {
+      company: "EY",
+      href: "https://www.ey.com",
+      badges: [],
+      location: "",
+      title: "Staff Accountant",
+      logoUrl: "/ey.png",
+      start: "Nov 2018",
+      end: "Feb 2019",
+      description:
+        "Performed internal audit and financial report audit services for clients in the Financial Services industry. Provided internal governance and compliance advisory services, with in-depth knowledge of risk assessment at both segment and organisational level. Received 4.6 out of 5 for appraisal.",
+    },
+    {
+      company: "Sumitomo Mitsui Banking Corporation",
+      href: "https://www.smbc.co.jp/global/",
+      badges: [],
+      location: "",
+      title: "Account Assistant",
+      logoUrl: "/smbc.jpg",
+      start: "Dec 2017",
+      end: "Feb 2018",
+      description:
+        "Managed client accounts and assisted clients with international transaction settlement and remittance. Supported clients in meeting Anti-Money Laundering reporting obligations required by government regulation, bridging between clients and government agencies as well as trade counterparties.",
     },
   ],
   education: [
